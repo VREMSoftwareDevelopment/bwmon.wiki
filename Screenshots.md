@@ -6,3 +6,7 @@
 
 [Usage By Month Chart](http://github.com/VREMSoftwareDevelopment/bwmon/tree/master/screenshots/UsageByMonthChart.jpg)
 
+[Usage By Year Data](http://github.com/VREMSoftwareDevelopment/bwmon/tree/master/screenshots/UsageByYearData.jpg)
+
+[Usage By Year Chart](http://github.com/VREMSoftwareDevelopment/bwmon/tree/master/screenshots/UsageByYearChart.jpg)
+
