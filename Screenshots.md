@@ -10,3 +10,4 @@
 
 [Usage By Year Chart](http://github.com/VREMSoftwareDevelopment/bwmon/tree/master/screenshots/UsageByYearChart.jpg)
 
+[Sample] (https://raw2.github.com/VREMSoftwareDevelopment/bwmon/master/dist/index.html)
