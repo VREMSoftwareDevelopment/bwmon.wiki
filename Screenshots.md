@@ -1,11 +1,11 @@
-[Usage By User Data](http://github.com/VREMSoftwareDevelopment/bwmon/tree/master/screenshots/UsageByUserData.jpg)
+![Usage by User Data Screenshot](https://github.com/VREMSoftwareDevelopment/bwmon/raw/master/screenshots/UsageByUserData.jpg "Sample Usage by User Data Screenshot")
 
-[Usage By User Chart](http://github.com/VREMSoftwareDevelopment/bwmon/tree/master/screenshots/UsageByUserChart.jpg)
+![Usage by User Chart Screenshot](https://github.com/VREMSoftwareDevelopment/bwmon/raw/master/screenshots/UsageByUserChart.jpg "Sample Usage by User Chart Screenshot")
 
-[Usage By Month Data](http://github.com/VREMSoftwareDevelopment/bwmon/tree/master/screenshots/UsageByMonthData.jpg)
+![Usage by Month Data Screenshot](https://github.com/VREMSoftwareDevelopment/bwmon/raw/master/screenshots/UsageByMonthData.jpg "Sample Usage by Month Data Screenshot")
 
-[Usage By Month Chart](http://github.com/VREMSoftwareDevelopment/bwmon/tree/master/screenshots/UsageByMonthChart.jpg)
+![Usage by Month Chart Screenshot](https://github.com/VREMSoftwareDevelopment/bwmon/raw/master/screenshots/UsageByMonthChart.jpg "Sample Usage by Month Chart Screenshot")
 
-[Usage By Year Data](http://github.com/VREMSoftwareDevelopment/bwmon/tree/master/screenshots/UsageByYearData.jpg)
+![Usage by Year Data Screenshot](https://github.com/VREMSoftwareDevelopment/bwmon/raw/master/screenshots/UsageByYearData.jpg "Sample Usage by Year Data Screenshot")
 
-[Usage By Year Chart](http://github.com/VREMSoftwareDevelopment/bwmon/tree/master/screenshots/UsageByYearChart.jpg)
+![Usage by Year Chart Screenshot](https://github.com/VREMSoftwareDevelopment/bwmon/raw/master/screenshots/UsageByYearChart.jpg "Sample Usage by Year Chart Screenshot")
