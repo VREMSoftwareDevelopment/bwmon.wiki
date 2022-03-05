@@ -2,4 +2,4 @@
 
 Provides per user bandwidth usage monitoring
 
-[Try a demo version of this application](http://vremsoftwaredevelopment.github.io/bwmon/demo)
+[Try a demo version of this application](https://vremsoftwaredevelopment.github.io/bwmon/)
